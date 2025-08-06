@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML eBook - Beginner to Advanced</title>
+  <style>
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f4ec;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #3e3e3e;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background: #d9cfc1;
+      padding: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #3e3e3e;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 0.5rem 1rem;
+      background: #f1e8d8;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #e2d6c3;
+    }
+    section {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      page-break-inside: avoid;
+    }
+    section h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+      color: #5e4630;
+    }
+    .chapter-number {
+      font-size: 0.9rem;
+      color: #999;
+      margin-bottom: 0.3rem;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+    pre {
+      background: #eee;
+      padding: 1rem;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-family: Consolas, monospace;
+      font-size: 1rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #aaa;
+      background: #f0e8d0;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>HTML eBook</h1>
+  <p>From Beginner to Advanced — A Complete Learning Guide</p>
+</header>
+
+<nav>
+  <a href="#ch1">Introduction</a>
+  <a href="#ch2">Structure</a>
+  <a href="#ch3">Text</a>
+  <a href="#ch4">Links</a>
+  <a href="#ch5">Images</a>
+  <a href="#ch6">Lists</a>
+  <a href="#ch7">Tables</a>
+  <a href="#ch8">Forms</a>
+  <a href="#ch9">Semantic</a>
+</nav>
+
+<section id="ch1">
+  <div class="chapter-number">Chapter 1</div>
+  <h2>What is HTML?</h2>
+  <p>HTML (HyperText Markup Language) is used to create the structure of web pages. It tells the browser how to display content like text, images, and links.</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, Kabir!&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Create a basic HTML page titled “My Portfolio” with a heading and one paragraph.</li>
+    <li>Open it in your browser using Live Server.</li>
+  </ul>
+</section>
+
+<section id="ch2">
+  <div class="chapter-number">Chapter 2</div>
+  <h2>Basic Structure of an HTML Page</h2>
+  <p>An HTML document has a standard layout that includes the doctype, head, and body.</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;HTML Structure&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;p&gt;This is a well-structured page.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Write an HTML document with a title, one heading, and two paragraphs.</li>
+    <li>Make sure to use <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code>.</li>
+  </ul>
+</section>
+
+<section id="ch3">
+  <div class="chapter-number">Chapter 3</div>
+  <h2>Text and Headings</h2>
+  <p>Use headings <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> to structure your content, and paragraphs <code>&lt;p&gt;</code> for normal text.</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+&lt;h2&gt;About Me&lt;/h2&gt;
+&lt;p&gt;This is a paragraph with some &lt;strong&gt;bold&lt;/strong&gt; and &lt;em&gt;italic&lt;/em&gt; text.&lt;/p&gt;
+&lt;p&gt;You can also highlight text using &lt;mark&gt;tags&lt;/mark&gt;.&lt;/p&gt;
+</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Create a page with 3 levels of headings and at least 2 paragraphs.</li>
+    <li>Use <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, and <code>&lt;mark&gt;</code> in the paragraphs.</li>
+  </ul>
+</section>
+
+<section id="ch4">
+  <div class="chapter-number">Chapter 4</div>
+  <h2>Links</h2>
+  <p>The <code>&lt;a&gt;</code> tag creates clickable links. Use the <code>href</code> attribute to specify the destination URL.</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;a href="https://www.google.com" target="_blank"&gt;Go to Google&lt;/a&gt;
+&lt;a href="#ch1"&gt;Back to Introduction&lt;/a&gt;
+</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Add two links to your page: one to an external website, and one to a section inside your page.</li>
+    <li>Make sure the external link opens in a new tab.</li>
+  </ul>
+</section>
+
+<section id="ch5">
+  <div class="chapter-number">Chapter 5</div>
+  <h2>Images</h2>
+  <p>Use the <code>&lt;img&gt;</code> tag to display images. It requires a <code>src</code> attribute (image URL) and an <code>alt</code> attribute (description).</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;img src="https://via.placeholder.com/150" alt="Placeholder Image" /&gt;</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Add an image of your choice to a page.</li>
+    <li>Write a meaningful alt text describing the image.</li>
+  </ul>
+</section>
+
+<section id="ch6">
+  <div class="chapter-number">Chapter 6</div>
+  <h2>Lists</h2>
+  <p>HTML supports ordered lists <code>&lt;ol&gt;</code> and unordered lists <code>&lt;ul&gt;</code>. List items go inside <code>&lt;li&gt;</code> tags.</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;First step&lt;/li&gt;
+  &lt;li&gt;Second step&lt;/li&gt;
+  &lt;li&gt;Third step&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Create a page with one ordered list and one unordered list.</li>
+    <li>Make sure each list has at least three items.</li>
+  </ul>
+</section>
+
+<section id="ch7">
+  <div class="chapter-number">Chapter 7</div>
+  <h2>Tables</h2>
+  <p>Tables organize data in rows and columns using <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code> (table rows), <code>&lt;th&gt;</code> (headers), and <code>&lt;td&gt;</code> (cells).</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Kabir&lt;/td&gt;
+    &lt;td&gt;19&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Create a table with 3 columns and 3 rows (including header).</li>
+    <li>Fill it with sample data like names and ages.</li>
+  </ul>
+</section>
+
+<section id="ch8">
+  <div class="chapter-number">Chapter 8</div>
+  <h2>Forms</h2>
+  <p>Forms let users input data. Common tags are <code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;textarea&gt;</code>, and <code>&lt;button&gt;</code>.</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;form&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name" /&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;label for="email"&gt;Email:&lt;/label&gt;
+  &lt;input type="email" id="email" name="email" /&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;label&gt;Gender:&lt;/label&gt;
+  &lt;input type="radio" name="gender" value="male" /&gt; Male
+  &lt;input type="radio" name="gender" value="female" /&gt; Female&lt;br&gt;&lt;br&gt;
+
+  &lt;label for="message"&gt;Message:&lt;/label&gt;&lt;br&gt;
+  &lt;textarea id="message" name="message" rows="4" cols="30"&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Create a form with fields: name, email, gender, message, and a submit button.</li>
+    <li>Try submitting the form (note: without backend, it won’t actually send anywhere).</li>
+  </ul>
+</section>
+
+<section id="ch9">
+  <div class="chapter-number">Chapter 9</div>
+  <h2>Semantic HTML</h2>
+  <p>Semantic tags give meaning to your HTML and improve accessibility and SEO. Use tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code>.</p>
+
+  <h3>🔍 Example:</h3>
+  <pre><code>&lt;header&gt;
+  &lt;h1&gt;My Website&lt;/h1&gt;
+&lt;/header&gt;
+&lt;nav&gt;
+  &lt;a href="#"&gt;Home&lt;/a&gt;
+  &lt;a href="#"&gt;About&lt;/a&gt;
+&lt;/nav&gt;
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Welcome&lt;/h2&gt;
+    &lt;p&gt;This is the main content.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;
+  &lt;p&gt;© 2025 Kabir Mahato&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+
+  <h3>📝 Exercise:</h3>
+  <ul>
+    <li>Structure a simple webpage using semantic tags.</li>
+    <li>Add a header, navigation, main section with one article, and a footer.</li>
+  </ul>
+</section>
+
+<footer>
+  &copy; 2025 HTML eBook by Kabir Mahato | All rights reserved
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
